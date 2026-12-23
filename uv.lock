@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.10"
 resolution-markers = [
     "python_full_version >= '3.15'",
@@ -648,7 +648,7 @@ wheels = [
 
 [package.optional-dependencies]
 toml = [
-    { name = "tomli", marker = "python_full_version < '3.11'" },
+    { name = "tomli" },
 ]
 
 [[package]]
@@ -889,7 +889,7 @@ name = "exceptiongroup"
 version = "1.3.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "typing-extensions", marker = "python_full_version < '3.11'" },
+    { name = "typing-extensions" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/50/79/66800aadf48771f6b62f7eb014e352e5d06856655206165d775e675a02c9/exceptiongroup-1.3.1.tar.gz", hash = "sha256:8b412432c6055b0b7d14c310000ae93352ed6754f70fa8f7c34141f91c4e3219", size = 30371, upload-time = "2025-11-21T23:01:54.787Z" }
 wheels = [
@@ -999,8 +999,8 @@ resolution-markers = [
     "python_full_version < '3.11'",
 ]
 dependencies = [
-    { name = "numpy", version = "2.2.6", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.11'" },
-    { name = "pillow", version = "12.3.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.11'" },
+    { name = "numpy", version = "2.2.6", source = { registry = "https://pypi.org/simple" } },
+    { name = "pillow", version = "12.3.0", source = { registry = "https://pypi.org/simple" } },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/81/c8/2b56274457e4fadcfa86bf7c0fb93f19e124ab8f38f4bfa4372423052046/imageio-2.38.0.tar.gz", hash = "sha256:fe1d406862f6bc2930e8ec662d7bc40d4370cb76e3390dcd33819560d2708531", size = 403333, upload-time = "2026-09-28T07:44:08.101Z" }
 wheels = [
@@ -1017,9 +1017,9 @@ resolution-markers = [
     "python_full_version == '3.11.*'",
 ]
 dependencies = [
-    { name = "numpy", version = "2.4.6", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version == '3.11.*'" },
+    { name = "numpy", version = "2.4.6", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12'" },
     { name = "numpy", version = "2.5.4", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12'" },
-    { name = "pillow", version = "13.0.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.11'" },
+    { name = "pillow", version = "13.0.0", source = { registry = "https://pypi.org/simple" } },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/f3/cd/69e4ac55b6dafdd2b5f32075236841a3945dea7323d0232d80f28c37cea8/imageio-2.38.1.tar.gz", hash = "sha256:6769f1f01c4dd46448307863a787c9a22fa4dbe11c0c88f525c6e410fdfd7983", size = 403667, upload-time = "2026-10-08T14:35:32.961Z" }
 wheels = [
@@ -1034,7 +1034,7 @@ resolution-markers = [
     "python_full_version < '3.11'",
 ]
 dependencies = [
-    { name = "zipp", marker = "python_full_version < '3.11'" },
+    { name = "zipp" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/6f/7e/1e7e8dc30634b93ebb3d58a3dea569ad146e656218d3960ab04f62047b29/importlib_metadata-9.0.1.tar.gz", hash = "sha256:ab830580bc0ef3db61ce8fae716389e5462b67e033018bab6d8f80ef17172f99", size = 59124, upload-time = "2026-08-28T15:30:34.646Z" }
 wheels = [
@@ -1049,7 +1049,7 @@ resolution-markers = [
     "python_full_version == '3.11.*'",
 ]
 dependencies = [
-    { name = "zipp", marker = "python_full_version == '3.11.*'" },
+    { name = "zipp" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/98/f6/4eda8458eb00ec03e715c376c6b23b3def69687924c68d36d1c4003d3bc4/importlib_metadata-10.1.0.tar.gz", hash = "sha256:82b04047fa09792c1a8cfeddfe08bec79e4b13c29c8469b0d3949860f61017e8", size = 67761, upload-time = "2026-10-24T00:01:44.856Z" }
 wheels = [
@@ -1534,9 +1534,9 @@ resolution-markers = [
     "python_full_version < '3.11'",
 ]
 dependencies = [
-    { name = "markdown", version = "3.10.3", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.11'" },
-    { name = "markupsafe", marker = "python_full_version < '3.11'" },
-    { name = "mkdocs", marker = "python_full_version < '3.11'" },
+    { name = "markdown", version = "3.10.3", source = { registry = "https://pypi.org/simple" } },
+    { name = "markupsafe" },
+    { name = "mkdocs" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/52/c0/f641843de3f612a6b48253f39244165acff36657a91cc903633d456ae1ac/mkdocs_autorefs-1.4.4.tar.gz", hash = "sha256:d54a284f27a7346b9c38f1f852177940c222da508e66edc816a0fa55fc6da197", size = 56588, upload-time = "2026-02-10T15:23:55.105Z" }
 wheels = [
@@ -1553,9 +1553,9 @@ resolution-markers = [
     "python_full_version == '3.11.*'",
 ]
 dependencies = [
-    { name = "markdown", version = "3.11.2", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.11'" },
-    { name = "markupsafe", marker = "python_full_version >= '3.11'" },
-    { name = "mkdocs", marker = "python_full_version >= '3.11'" },
+    { name = "markdown", version = "3.11.2", source = { registry = "https://pypi.org/simple" } },
+    { name = "markupsafe" },
+    { name = "mkdocs" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/e0/e0/1e8ed4e8dabdcba8cba5dbf4b8ce49bb3b51e750177155247abb5345d48a/mkdocs_autorefs-1.4.5.tar.gz", hash = "sha256:856f75b327b7717923ce06267094650689a510a748c48657f5333965950c2788", size = 59736, upload-time = "2026-10-22T15:03:55.402Z" }
 wheels = [
@@ -1585,17 +1585,17 @@ resolution-markers = [
     "python_full_version < '3.11'",
 ]
 dependencies = [
-    { name = "babel", marker = "python_full_version < '3.11'" },
-    { name = "backrefs", marker = "python_full_version < '3.11'" },
-    { name = "colorama", marker = "python_full_version < '3.11'" },
-    { name = "jinja2", marker = "python_full_version < '3.11'" },
-    { name = "markdown", version = "3.10.3", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.11'" },
-    { name = "mkdocs", marker = "python_full_version < '3.11'" },
-    { name = "mkdocs-material-extensions", marker = "python_full_version < '3.11'" },
-    { name = "paginate", marker = "python_full_version < '3.11'" },
-    { name = "pygments", marker = "python_full_version < '3.11'" },
-    { name = "pymdown-extensions", marker = "python_full_version < '3.11'" },
-    { name = "requests", marker = "python_full_version < '3.11'" },
+    { name = "babel" },
+    { name = "backrefs" },
+    { name = "colorama" },
+    { name = "jinja2" },
+    { name = "markdown", version = "3.10.3", source = { registry = "https://pypi.org/simple" } },
+    { name = "mkdocs" },
+    { name = "mkdocs-material-extensions" },
+    { name = "paginate" },
+    { name = "pygments" },
+    { name = "pymdown-extensions" },
+    { name = "requests" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/f1/cd/c05d3a530ba7934f144fb45f7203cd236adc25c7bdcc34673d202f4b0278/mkdocs_material-9.7.7.tar.gz", hash = "sha256:c0649c065b1b0512d60aad8c10f947f8e455284475239b364b610f2deb4d0855", size = 4097923, upload-time = "2026-07-17T16:21:33.156Z" }
 wheels = [
@@ -1612,17 +1612,17 @@ resolution-markers = [
     "python_full_version == '3.11.*'",
 ]
 dependencies = [
-    { name = "babel", marker = "python_full_version >= '3.11'" },
-    { name = "backrefs", marker = "python_full_version >= '3.11'" },
-    { name = "colorama", marker = "python_full_version >= '3.11'" },
-    { name = "jinja2", marker = "python_full_version >= '3.11'" },
-    { name = "markdown", version = "3.11.2", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.11'" },
-    { name = "mkdocs", marker = "python_full_version >= '3.11'" },
-    { name = "mkdocs-material-extensions", marker = "python_full_version >= '3.11'" },
-    { name = "paginate", marker = "python_full_version >= '3.11'" },
-    { name = "pygments", marker = "python_full_version >= '3.11'" },
-    { name = "pymdown-extensions", marker = "python_full_version >= '3.11'" },
-    { name = "requests", marker = "python_full_version >= '3.11'" },
+    { name = "babel" },
+    { name = "backrefs" },
+    { name = "colorama" },
+    { name = "jinja2" },
+    { name = "markdown", version = "3.11.2", source = { registry = "https://pypi.org/simple" } },
+    { name = "mkdocs" },
+    { name = "mkdocs-material-extensions" },
+    { name = "paginate" },
+    { name = "pygments" },
+    { name = "pymdown-extensions" },
+    { name = "requests" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/b9/02/3c0df248819286810d8479b3a72d9531db0cc36c042fe1ab3985f137c664/mkdocs_material-9.8.0.tar.gz", hash = "sha256:1ed4c5edaf405a3fb62e55288b8fdff592971729361548b1ffa757bf9849fb81", size = 4094495, upload-time = "2026-10-24T09:50:16.181Z" }
 wheels = [
@@ -1646,12 +1646,12 @@ resolution-markers = [
     "python_full_version < '3.11'",
 ]
 dependencies = [
-    { name = "jinja2", marker = "python_full_version < '3.11'" },
-    { name = "markdown", version = "3.10.3", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.11'" },
-    { name = "markupsafe", marker = "python_full_version < '3.11'" },
-    { name = "mkdocs", marker = "python_full_version < '3.11'" },
-    { name = "mkdocs-autorefs", version = "1.4.4", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.11'" },
-    { name = "pymdown-extensions", marker = "python_full_version < '3.11'" },
+    { name = "jinja2" },
+    { name = "markdown", version = "3.10.3", source = { registry = "https://pypi.org/simple" } },
+    { name = "markupsafe" },
+    { name = "mkdocs" },
+    { name = "mkdocs-autorefs", version = "1.4.4", source = { registry = "https://pypi.org/simple" } },
+    { name = "pymdown-extensions" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/53/71/f85bdf13355073ae15a7375f09879375a830553552e58c1c4b7e0bbc5c8b/mkdocstrings-1.0.6.tar.gz", hash = "sha256:a0b8c2bdd29a6416c80d717aa369bbf7831946bd9f23c2a66db1b1dbe7693dbd", size = 100649, upload-time = "2026-07-11T19:38:05.732Z" }
 wheels = [
@@ -1660,7 +1660,7 @@ wheels = [
 
 [package.optional-dependencies]
 python = [
-    { name = "mkdocstrings-python", version = "2.0.9", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.11'" },
+    { name = "mkdocstrings-python", version = "2.0.9", source = { registry = "https://pypi.org/simple" } },
 ]
 
 [[package]]
@@ -1673,12 +1673,12 @@ resolution-markers = [
     "python_full_version == '3.11.*'",
 ]
 dependencies = [
-    { name = "jinja2", marker = "python_full_version >= '3.11'" },
-    { name = "markdown", version = "3.11.2", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.11'" },
-    { name = "markupsafe", marker = "python_full_version >= '3.11'" },
-    { name = "mkdocs", marker = "python_full_version >= '3.11'" },
-    { name = "mkdocs-autorefs", version = "1.4.5", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.11'" },
-    { name = "pymdown-extensions", marker = "python_full_version >= '3.11'" },
+    { name = "jinja2" },
+    { name = "markdown", version = "3.11.2", source = { registry = "https://pypi.org/simple" } },
+    { name = "markupsafe" },
+    { name = "mkdocs" },
+    { name = "mkdocs-autorefs", version = "1.4.5", source = { registry = "https://pypi.org/simple" } },
+    { name = "pymdown-extensions" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/27/cc/e3ed8b16851f5d664dffcf8f55fc60d0d3f736a3edca21d1508105d1255a/mkdocstrings-1.0.8.tar.gz", hash = "sha256:b50fc326230906425c82ee9ec59b80e5db00892b2b593d4d0b841a0d4acf537b", size = 107444, upload-time = "2026-10-19T15:43:02.157Z" }
 wheels = [
@@ -1687,7 +1687,7 @@ wheels = [
 
 [package.optional-dependencies]
 python = [
-    { name = "mkdocstrings-python", version = "2.0.10", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.11'" },
+    { name = "mkdocstrings-python", version = "2.0.10", source = { registry = "https://pypi.org/simple" } },
 ]
 
 [[package]]
@@ -1698,10 +1698,10 @@ resolution-markers = [
     "python_full_version < '3.11'",
 ]
 dependencies = [
-    { name = "griffelib", version = "2.3.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.11'" },
-    { name = "mkdocs-autorefs", version = "1.4.4", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.11'" },
-    { name = "mkdocstrings", version = "1.0.6", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.11'" },
-    { name = "typing-extensions", marker = "python_full_version < '3.11'" },
+    { name = "griffelib", version = "2.3.0", source = { registry = "https://pypi.org/simple" } },
+    { name = "mkdocs-autorefs", version = "1.4.4", source = { registry = "https://pypi.org/simple" } },
+    { name = "mkdocstrings", version = "1.0.6", source = { registry = "https://pypi.org/simple" } },
+    { name = "typing-extensions" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/96/11/640067d1ad713ea99c233e53e57a4c300d9885f904a61371d7ef90dea549/mkdocstrings_python-2.0.9.tar.gz", hash = "sha256:ae945637dc0618c6beedbee169f10c0234b77f322c53db3fc9fb4c29b3013038", size = 203006, upload-time = "2026-09-22T13:43:27.712Z" }
 wheels = [
@@ -1718,9 +1718,9 @@ resolution-markers = [
     "python_full_version == '3.11.*'",
 ]
 dependencies = [
-    { name = "griffelib", version = "2.4.1", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.11'" },
-    { name = "mkdocs-autorefs", version = "1.4.5", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.11'" },
-    { name = "mkdocstrings", version = "1.0.8", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.11'" },
+    { name = "griffelib", version = "2.4.1", source = { registry = "https://pypi.org/simple" } },
+    { name = "mkdocs-autorefs", version = "1.4.5", source = { registry = "https://pypi.org/simple" } },
+    { name = "mkdocstrings", version = "1.0.8", source = { registry = "https://pypi.org/simple" } },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/fb/43/4783d5606de4f5e4bea10388c8741b0c40d03e7cb9527b94ad35966351f5/mkdocstrings_python-2.0.10.tar.gz", hash = "sha256:5e34ae56b2f20a57807ee479d603ddc5ec7cc6d2252c4c177754627ef2d3b833", size = 207682, upload-time = "2026-10-19T15:58:07.934Z" }
 wheels = [
@@ -2406,7 +2406,7 @@ wheels = [
 
 [[package]]
 name = "placo"
-version = "0.11.0"
+version = "0.13.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "cmeel" },
@@ -2421,28 +2421,28 @@ dependencies = [
     { name = "rhoban-cmeel-jsoncpp" },
     { name = "viser" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/0b/2d/c22d53a262cc4623acdab196cfd0d5775d168fee824be69739af94979900/placo-0.11.0.tar.gz", hash = "sha256:fe56a1dc026ded55444c017aed2fb633e6f95b7172b55095cfa1e4449c5591ee", size = 225764, upload-time = "2026-11-01T18:39:46.154Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/84/4a/5d2e1fdf020c0d07491989c20238f7267b90cad5d5e08fdf0d12a1ff2d79/placo-0.13.0.tar.gz", hash = "sha256:520d91a642f3cb975fb85fe1b519bb9510aab1dcbf268c3c4f97942eb21b45f4", size = 228730, upload-time = "2026-12-16T15:01:08.968Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/a5/ec/8cef11c19b8a05c7b29f2a2b20af4da7760e76d34e83a229001f20221fb6/placo-0.11.0-0-cp310-cp310-macosx_10_9_x86_64.whl", hash = "sha256:57079d79b33a52aff23da59226ca5047791dde3616af59d5694489c92f2ee9dc", size = 1856858, upload-time = "2026-11-01T18:39:12.131Z" },
-    { url = "https://files.pythonhosted.org/packages/52/89/94240b44f29c7a92097462304d81e4e130845d8c25a7799f2bb522ee80d7/placo-0.11.0-0-cp310-cp310-macosx_11_0_arm64.whl", hash = "sha256:3a96dc503bf26e943c3686c308749f1355266494ca7d2eb09b2db196a9772bfb", size = 1762398, upload-time = "2026-11-01T18:39:14.178Z" },
-    { url = "https://files.pythonhosted.org/packages/b4/58/227b38539de749d9647d57b17ac1a45873e87ea2854b06ee3a173df2c3e1/placo-0.11.0-0-cp310-cp310-manylinux_2_28_aarch64.whl", hash = "sha256:a0898cfcaf7dd2b1bf7ca79ff1d61cc884c150ed8f3a4bb4d93ebb3e5e7a667c", size = 2485787, upload-time = "2026-11-01T18:39:15.933Z" },
-    { url = "https://files.pythonhosted.org/packages/2b/9a/9a3224581b1200cbe4588a012e9664524d8ebcc3665203bec99d2cfdf9de/placo-0.11.0-0-cp310-cp310-manylinux_2_28_x86_64.whl", hash = "sha256:43d4fbe71d53a91afd524c10c2813f75b0595b94fcb69c6be50bfe3b7370b893", size = 2588818, upload-time = "2026-11-01T18:39:17.832Z" },
-    { url = "https://files.pythonhosted.org/packages/8f/4c/963dfd7aea922d4b76c05d5098f7095b95efa61758ccc79db63f81c2a45b/placo-0.11.0-0-cp311-cp311-macosx_10_9_x86_64.whl", hash = "sha256:b10053634ea9104cade5619c8e050d2c75b61a86fbd66e97661960c6425d9834", size = 1856863, upload-time = "2026-11-01T18:39:19.291Z" },
-    { url = "https://files.pythonhosted.org/packages/ca/8b/52a9e92ea3007d3003836f967be45b9a147ae8eb0403e12af5398ece6f68/placo-0.11.0-0-cp311-cp311-macosx_11_0_arm64.whl", hash = "sha256:4f65c4016ee39d191cfd9dd5a126c0f837edf5f23d6d5f16a4bb95b2a08bf636", size = 1762398, upload-time = "2026-11-01T18:39:21.177Z" },
-    { url = "https://files.pythonhosted.org/packages/05/d7/8024c8bc38ad4c318f6978af2bdf5eac0360dc42b81ed0b11a691b144817/placo-0.11.0-0-cp311-cp311-manylinux_2_28_aarch64.whl", hash = "sha256:2c1067072edbff392706b515581e04a7b2bd85dbca00ec91ac36917bd979bbaf", size = 2485335, upload-time = "2026-11-01T18:39:22.94Z" },
-    { url = "https://files.pythonhosted.org/packages/b3/8e/02d869ea4897a93fe45e402495607643c7cb7ee9c4ccb9980b24ff38b010/placo-0.11.0-0-cp311-cp311-manylinux_2_28_x86_64.whl", hash = "sha256:b239219516aa1e760aa6ac5340c76399f51913dea1b1b35d17a3127706e82753", size = 2588739, upload-time = "2026-11-01T18:39:24.668Z" },
-    { url = "https://files.pythonhosted.org/packages/c5/48/f572f8840a2d4a6f6a85a374334e746a98263a8aa307c69b126207c9c134/placo-0.11.0-0-cp312-cp312-macosx_10_9_x86_64.whl", hash = "sha256:9ab6442c4d5111c1635d753ef5cf9dedbaa8bf69d94710a35614bb40dabb10ab", size = 1875292, upload-time = "2026-11-01T18:39:26.652Z" },
-    { url = "https://files.pythonhosted.org/packages/37/27/f6d683b1c97c8c5454dfeb93d91f1eae2c79f85c08ad4a241b7437c4711f/placo-0.11.0-0-cp312-cp312-macosx_11_0_arm64.whl", hash = "sha256:f40ac8f70516ac422bc374257d944e6e44a50035032fbc09f4844978dd52da5f", size = 1773905, upload-time = "2026-11-01T18:39:28.382Z" },
-    { url = "https://files.pythonhosted.org/packages/0e/09/52e24aa20980bd97ed06da88e6a5d6ceb069f86db5795cb6b509f78f671f/placo-0.11.0-0-cp312-cp312-manylinux_2_28_aarch64.whl", hash = "sha256:4ce7bbf0a58eb0650350b66701cd1380b6dcbdb348498dc5913a5263a502d718", size = 2463545, upload-time = "2026-11-01T18:39:29.784Z" },
-    { url = "https://files.pythonhosted.org/packages/97/ae/b7c75338af8845710e97bf487668e285d6b87489ad77fa26a93eee3284d4/placo-0.11.0-0-cp312-cp312-manylinux_2_28_x86_64.whl", hash = "sha256:09bfd8d9bb0ed000614d08376d0449a40c366ce96c76ebfdb5a936cb8715cfd4", size = 2572674, upload-time = "2026-11-01T18:39:31.636Z" },
-    { url = "https://files.pythonhosted.org/packages/77/5f/e60ddc9837b5df0990ea2ee70a5fa07c4bf18609d1554071cb3216a6ec4d/placo-0.11.0-0-cp313-cp313-macosx_10_9_x86_64.whl", hash = "sha256:35d0a5ac14bbcdc37386f4f414f0c511b1bb8f0de09639656a48b96189d5d2e7", size = 1875290, upload-time = "2026-11-01T18:39:33.247Z" },
-    { url = "https://files.pythonhosted.org/packages/ce/e6/a9025b6a4024ab1f6f3c31198ae935b2ef7027e0b4cdce6dbf4e66190531/placo-0.11.0-0-cp313-cp313-macosx_11_0_arm64.whl", hash = "sha256:7029e53b709ad17f1f5af67363d9efb975dab1cd04c15998e92b75e01525bb1f", size = 1773918, upload-time = "2026-11-01T18:39:34.728Z" },
-    { url = "https://files.pythonhosted.org/packages/71/c0/59a34b5b0af4a50213ab9f496aab17434e353e1af0e35ad23d4864e8984f/placo-0.11.0-0-cp313-cp313-manylinux_2_28_aarch64.whl", hash = "sha256:70c135e6dc78c2ceba5ad139652f5db513c95f0c5c39230cc802f98e1849eff1", size = 2463543, upload-time = "2026-11-01T18:39:36.23Z" },
-    { url = "https://files.pythonhosted.org/packages/a3/b6/911df700cc877e5a248d53c2d89da346613c09f945a07eb44e7a6cabcf7a/placo-0.11.0-0-cp313-cp313-manylinux_2_28_x86_64.whl", hash = "sha256:2fcb4f3e037f425d995f49d8725e0098329711f4684da73508a87381d7ebe4d6", size = 2572669, upload-time = "2026-11-01T18:39:38.022Z" },
-    { url = "https://files.pythonhosted.org/packages/ae/4d/25fc287c3166e7432ca7e951997fc2878505742541cb09a4d3565c9de6f1/placo-0.11.0-0-cp314-cp314-macosx_10_9_x86_64.whl", hash = "sha256:9c1e520126deee28218540043329ac3c6c3c498bb7c767eda04a876af57c3e2f", size = 1877009, upload-time = "2026-11-01T18:39:39.848Z" },
-    { url = "https://files.pythonhosted.org/packages/42/12/22e311bcdffcf3049e05a4268b0889f97d600c7cfa2d52621604bca88152/placo-0.11.0-0-cp314-cp314-macosx_11_0_arm64.whl", hash = "sha256:28170a2c696545db28773a59620f06e797baef9398b50dc2d557a5128d521b70", size = 1776218, upload-time = "2026-11-01T18:39:41.32Z" },
-    { url = "https://files.pythonhosted.org/packages/03/f5/d0693e2381e1961b80670ae5ab133ae642c1ceba06adfd904c1d9f5fa41b/placo-0.11.0-0-cp314-cp314-manylinux_2_28_aarch64.whl", hash = "sha256:440e6572403edd33f65473d584c151e2b0eb110afee40adba297cf5a21215515", size = 2470136, upload-time = "2026-11-01T18:39:42.801Z" },
-    { url = "https://files.pythonhosted.org/packages/ef/4e/b1d87400cdb9b92dde9152f0c58a7e19964f103b974c9429f15f2b5ffca0/placo-0.11.0-0-cp314-cp314-manylinux_2_28_x86_64.whl", hash = "sha256:df5fdce47b872fd47a9eae81d2333a38ac9fbb6da5a7fc4fb82aeb887d3b88fe", size = 2579038, upload-time = "2026-11-01T18:39:44.691Z" },
+    { url = "https://files.pythonhosted.org/packages/c0/7c/09931ff5b9b57815a400d78f39f25ff13f81eeca72c224f1fbe64641e836/placo-0.13.0-0-cp310-cp310-macosx_10_9_x86_64.whl", hash = "sha256:6f6d909b6999e216faf171c96a8b3bc4b2ef23def2a6e96cf7ea935baa9f6f60", size = 1928742, upload-time = "2026-12-16T15:00:39.786Z" },
+    { url = "https://files.pythonhosted.org/packages/c2/85/1a33464fac532b3e4d98b3215791214b24928ffdfbcc93c482381f09b605/placo-0.13.0-0-cp310-cp310-macosx_11_0_arm64.whl", hash = "sha256:0dcbfc7aca43c33eed35563cc18ac28ca8068d9e1aa48c95ccf94a1ed242c7f0", size = 1847172, upload-time = "2026-12-16T15:00:41.639Z" },
+    { url = "https://files.pythonhosted.org/packages/13/5a/7fe7dc811d742849d88b61d22ad7b989aa81943af15b8e4bc5e1b85d0bbd/placo-0.13.0-0-cp310-cp310-manylinux_2_28_aarch64.whl", hash = "sha256:f483fa86d573c02195688bfcfdb45201070ed25e4cf3bcc0cc818d291058a9ae", size = 2553711, upload-time = "2026-12-16T15:00:43.186Z" },
+    { url = "https://files.pythonhosted.org/packages/21/37/515979aedd4b9e56a1db46f40f759f63211907cdfebf4bf3252e3ff20e90/placo-0.13.0-0-cp310-cp310-manylinux_2_28_x86_64.whl", hash = "sha256:57402179fef10f486d678b3b610e4fdb0ba211abc808de3b5146ef882d6fe5f5", size = 2648256, upload-time = "2026-12-16T15:00:44.564Z" },
+    { url = "https://files.pythonhosted.org/packages/b4/52/b5cad519e600c86c44fa16f37ef5ae36310cf87e1d99f18a4ce5b613cbbf/placo-0.13.0-0-cp311-cp311-macosx_10_9_x86_64.whl", hash = "sha256:547e033c94e8d64d17b77ea373816ee2d7031bc427abd632ac8eaae661c2eaeb", size = 1928746, upload-time = "2026-12-16T15:00:46.124Z" },
+    { url = "https://files.pythonhosted.org/packages/48/95/19888260c6b65fac21fffff612551b0beeadbb54cd91c6c92637773935a4/placo-0.13.0-0-cp311-cp311-macosx_11_0_arm64.whl", hash = "sha256:7854007c42a5777a58278264786ba60872dfee10d6dd29415836c9223cfd16f3", size = 1847166, upload-time = "2026-12-16T15:00:47.781Z" },
+    { url = "https://files.pythonhosted.org/packages/e9/f4/ff37b0b22ce188b597df8251ea88673462a91279f0b57354a095768b5cf2/placo-0.13.0-0-cp311-cp311-manylinux_2_28_aarch64.whl", hash = "sha256:9c5a3d2e795f4802d34813a07807048917e4770674b43a42c87c09e247fc0108", size = 2553171, upload-time = "2026-12-16T15:00:49.123Z" },
+    { url = "https://files.pythonhosted.org/packages/f0/f6/4e8b438127967b4cfb5ede698eefe48dff4808a356c2ba30b4caf8c79bd0/placo-0.13.0-0-cp311-cp311-manylinux_2_28_x86_64.whl", hash = "sha256:2152d4f11e560cf31a3e6ce694b2e8a38eb0ca404e535be0ca5a03a4bbe00ab4", size = 2648133, upload-time = "2026-12-16T15:00:50.57Z" },
+    { url = "https://files.pythonhosted.org/packages/50/70/c3ca1ff2f20854025b0fb2f8468f727efacdaf0de66c68adcfc04b513d0a/placo-0.13.0-0-cp312-cp312-macosx_10_9_x86_64.whl", hash = "sha256:22b9408e2a6cba4972deffa56c579e6b3110b149d1036083855aed71188eda53", size = 1947198, upload-time = "2026-12-16T15:00:51.99Z" },
+    { url = "https://files.pythonhosted.org/packages/16/4a/55a58db41bfcb8affb1b6fa3438ad40c5f2ea9fe8a557b31da818613e5e4/placo-0.13.0-0-cp312-cp312-macosx_11_0_arm64.whl", hash = "sha256:2ea84dbc0a9e9706fbc651c3891bb8c7870073287491ed014726f33722f77562", size = 1857731, upload-time = "2026-12-16T15:00:53.301Z" },
+    { url = "https://files.pythonhosted.org/packages/e5/5a/dfffe67ba63fb7d44e0b3c311495d5dce67b7817b309d4d0d344b0f896be/placo-0.13.0-0-cp312-cp312-manylinux_2_28_aarch64.whl", hash = "sha256:ad332b2fbe63ea2610b3d3b06383ed20c5fb34f65dcac59ceb9e438a2099ebd2", size = 2531327, upload-time = "2026-12-16T15:00:54.845Z" },
+    { url = "https://files.pythonhosted.org/packages/87/cd/dbb4fb54dc26ff05554850e765989f269dbb29693d460d8d912799547f1e/placo-0.13.0-0-cp312-cp312-manylinux_2_28_x86_64.whl", hash = "sha256:4df8f111df22cc6d98d3cd10466e64a447f56dbe21ae91c9341067af8685e2cd", size = 2632356, upload-time = "2026-12-16T15:00:56.321Z" },
+    { url = "https://files.pythonhosted.org/packages/94/d2/74f86dc8ea45c3c99ab376c98514c5e8581c4a50e55a88ff94eb3954876a/placo-0.13.0-0-cp313-cp313-macosx_10_9_x86_64.whl", hash = "sha256:60530bc0fbfde1dd9442f90f9e163a1263886a49312c8bf7e20fa248d5650bdc", size = 1947201, upload-time = "2026-12-16T15:00:57.721Z" },
+    { url = "https://files.pythonhosted.org/packages/96/6b/097c62b3e44a080ed0688cdd46967f333b0785049f1dd4e160b6a3d5787b/placo-0.13.0-0-cp313-cp313-macosx_11_0_arm64.whl", hash = "sha256:6f4abe5a4abed7c9012d85ea7e383d39f10481f1bd81f26c2de6fb5c011133e2", size = 1857725, upload-time = "2026-12-16T15:00:59.068Z" },
+    { url = "https://files.pythonhosted.org/packages/91/25/7ded521bf6df80d050019948a556d3d828cd97d40b5d51b73d2a1966066d/placo-0.13.0-0-cp313-cp313-manylinux_2_28_aarch64.whl", hash = "sha256:2b5b2a3c9f780eb1cfb15a2b5d6638ba7bd203505360ed2de49a971e4a605922", size = 2531340, upload-time = "2026-12-16T15:01:00.355Z" },
+    { url = "https://files.pythonhosted.org/packages/1f/f2/29462a1328871923224178c100cff94fafb10435cdaf21fd623759612e4b/placo-0.13.0-0-cp313-cp313-manylinux_2_28_x86_64.whl", hash = "sha256:b21ed96c4dd61773abc960c2a35b26fc95bc15b1da3d72aad6f6d331219559fe", size = 2632368, upload-time = "2026-12-16T15:01:01.761Z" },
+    { url = "https://files.pythonhosted.org/packages/aa/de/d6b68adf9c2b0a27a9b5604788db40ab162b80bf981f9accc3e4eb34ecf8/placo-0.13.0-0-cp314-cp314-macosx_10_9_x86_64.whl", hash = "sha256:17aa70f0f4f8f304de382abe52b378e71fd732a1d5a1de5f3e29c719517a2ee1", size = 1948822, upload-time = "2026-12-16T15:01:03.108Z" },
+    { url = "https://files.pythonhosted.org/packages/6b/8f/2daa8d04f32ac8c585e11562fe2384f25afb609567fdbbfd88bda05aca8a/placo-0.13.0-0-cp314-cp314-macosx_11_0_arm64.whl", hash = "sha256:6abb9bb4ea9981c45063d0caf7f853cd7f33406d8537b0f59acc7e8342011d67", size = 1860201, upload-time = "2026-12-16T15:01:04.592Z" },
+    { url = "https://files.pythonhosted.org/packages/bf/a4/e401d776cedf8bde8951d95abf95e273107b0a206c0c7613d24a065ea051/placo-0.13.0-0-cp314-cp314-manylinux_2_28_aarch64.whl", hash = "sha256:a354f263ac88678107d1bb4c5d4ba08aa4e1053293d9dec4985361a15ed48b95", size = 2538443, upload-time = "2026-12-16T15:01:06.021Z" },
+    { url = "https://files.pythonhosted.org/packages/d3/c5/783e904a4835a6f54cfcd078d7bdbfcc8add4b3e9f07be8f1bcf58794ded/placo-0.13.0-0-cp314-cp314-manylinux_2_28_x86_64.whl", hash = "sha256:66dd68c609f9fa0bc0a75de58292ac2c7cc628879abf34af883115a9499dd303", size = 2638719, upload-time = "2026-12-16T15:01:07.504Z" },
 ]
 
 [[package]]
@@ -2488,11 +2488,11 @@ resolution-markers = [
     "python_full_version < '3.11'",
 ]
 dependencies = [
-    { name = "cfgv", marker = "python_full_version < '3.11'" },
-    { name = "identify", marker = "python_full_version < '3.11'" },
-    { name = "nodeenv", marker = "python_full_version < '3.11'" },
-    { name = "pyyaml", marker = "python_full_version < '3.11'" },
-    { name = "virtualenv", marker = "python_full_version < '3.11'" },
+    { name = "cfgv" },
+    { name = "identify" },
+    { name = "nodeenv" },
+    { name = "pyyaml" },
+    { name = "virtualenv" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/74/89/1f3e8e1fc3e97de0fa963495832f581f025f29471602a309e48808244292/pre_commit-4.6.2.tar.gz", hash = "sha256:8f5d7bfb021ecdbcd9d49d89847082dd24172ccde534390081a679ad046e2441", size = 198670, upload-time = "2026-08-10T22:07:18.421Z" }
 wheels = [
@@ -2509,11 +2509,11 @@ resolution-markers = [
     "python_full_version == '3.11.*'",
 ]
 dependencies = [
-    { name = "cfgv", marker = "python_full_version >= '3.11'" },
-    { name = "identify", marker = "python_full_version >= '3.11'" },
-    { name = "nodeenv", marker = "python_full_version >= '3.11'" },
-    { name = "pyyaml", marker = "python_full_version >= '3.11'" },
-    { name = "virtualenv", marker = "python_full_version >= '3.11'" },
+    { name = "cfgv" },
+    { name = "identify" },
+    { name = "nodeenv" },
+    { name = "pyyaml" },
+    { name = "virtualenv" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/3a/c3/6965c2690ddce885ec75121572d065a5b94c5a5d8d3e657927ecda9fd715/pre_commit-4.7.0.tar.gz", hash = "sha256:1f3deee12b914c8fa184bd2b5953391c2e4f36763e403d4a23dc9983fa7c6e86", size = 198120, upload-time = "2026-10-12T20:45:40.32Z" }
 wheels = [
@@ -2724,8 +2724,8 @@ resolution-markers = [
     "python_full_version < '3.11'",
 ]
 dependencies = [
-    { name = "six", marker = "python_full_version < '3.11'" },
-    { name = "tzdata", marker = "python_full_version < '3.11'" },
+    { name = "six" },
+    { name = "tzdata" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/0e/df/f15f80383f152452d8985b36d95cb8751f901a3e0ff4cd27f7e118f168e2/python_dateutil-3.0.0.tar.gz", hash = "sha256:7ebcb3c29a92f3ceafe79a7a48a5c45677e9e004bbeec5742ac0bbb00560b7a2", size = 271066, upload-time = "2026-10-21T23:41:45.075Z" }
 wheels = [
@@ -2742,7 +2742,7 @@ resolution-markers = [
     "python_full_version == '3.11.*'",
 ]
 dependencies = [
-    { name = "tzdata", marker = "python_full_version >= '3.11'" },
+    { name = "tzdata" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/18/39/b3927f3616f6223832f9b760e4208e8a7c7e1dea2b4d9ad7d32a5d214c3a/python_dateutil-4.0.0.tar.gz", hash = "sha256:d7295ff14fdc0f92f662100bfb6c551d160ca090f2939f1ec5b9794265c03f06", size = 250419, upload-time = "2026-11-01T07:02:42.426Z" }
 wheels = [
